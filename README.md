@@ -35,6 +35,14 @@ npm run dev         # Next.js on localhost:3000 (separate terminal)
 
 Open http://localhost:3000, create a room, and join it from a second browser/incognito window.
 
+### npm scripts
+
+- `npm run dev` — Next.js dev server on http://localhost:3000
+- `npm run dev:party` — PartyKit realtime server on http://localhost:1999
+- `npm run build` / `npm run start` — production build and server
+- `npm run lint` — ESLint via `next lint`
+- `npm run deploy:party` — deploy the PartyKit server
+
 ### End-to-end test
 
 With `npm run dev:party` running:
